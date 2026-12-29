@@ -1,0 +1,35 @@
+Task 03: Simulate testbench - digital_controller Scoreboard Log
+============================================================================
+[PRACTICE-T01] time=16ns rst=0 en=0 a=0 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T02] time=26ns rst=0 en=0 a=0 b=1 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T03] time=36ns rst=0 en=0 a=1 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T04] time=46ns rst=0 en=0 a=1 b=1 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T05] time=56ns rst=0 en=1 a=0 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T06] time=66ns rst=0 en=1 a=0 b=1 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T07] time=76ns rst=0 en=1 a=1 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T08] time=86ns rst=0 en=1 a=1 b=1 | gold=1 exp=1 out=1 | PASS
+[PRACTICE-T09] time=96ns rst=1 en=0 a=0 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T10] time=106ns rst=1 en=0 a=0 b=1 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T11] time=116ns rst=1 en=0 a=1 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T12] time=126ns rst=1 en=0 a=1 b=1 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T13] time=136ns rst=1 en=1 a=0 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T14] time=146ns rst=1 en=1 a=0 b=1 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T15] time=156ns rst=1 en=1 a=1 b=0 | gold=0 exp=0 out=0 | PASS
+[PRACTICE-T16] time=166ns rst=1 en=1 a=1 b=1 | gold=0 exp=0 out=0 | PASS
+[VAL-T01] time=176ns rst=0 en=1 a=1 b=1 | gold=1 exp=1 out=1 | PASS
+[VAL-T02] time=186ns rst=0 en=1 a=x b=1 | gold=x exp=x out=x | PASS
+[VAL-T03] time=196ns rst=1 en=1 a=1 b=1 | gold=0 exp=1 out=0 | MISMATCH flagged (negative test PASS)
+[SYN-T04] time=206ns rst=0 en=1 a=1 b=1 | gold=1 exp=1 out=1 | PASS
+[SYN-T05] time=216ns rst=1 en=1 a=1 b=1 | gold=0 exp=0 out=0 | PASS
+[SYN-T06] time=226ns rst=0 en=1 a=1 b=1 | gold=1 exp=1 out=1 | PASS
+[SYN-T07] time=236ns rst=0 en=0 a=1 b=1 | gold=0 exp=0 out=0 | PASS
+[SYN-T08] time=246ns rst=0 en=1 a=x b=0 | gold=0 exp=0 out=0 | PASS
+[SYN-T09] time=256ns rst=1 en=1 a=x b=1 | gold=0 exp=0 out=0 | PASS
+[SYN-T10] time=266ns rst=0 en=1 a=1 b=1 | gold=1 exp=1 out=1 | PASS
+[SYN-T11A] time=269ns rst=0 en=1 a=0 b=1 | gold=1 exp=1 out=1 | PASS
+[SYN-T11B] time=276ns rst=0 en=1 a=0 b=1 | gold=0 exp=0 out=0 | PASS
+----------------------------------------------------------------------------
+SUMMARY: Total=28 | Practice=16/16 PASS | VAL-T01..T02=2/2 PASS | VAL-T03 neg_caught=1/1 | Corners=9/9 PASS | FAIL=0
+Simulation finished at time=286ns
+============================================================================
+$finish called at time : 286 ns
