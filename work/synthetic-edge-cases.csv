@@ -1,0 +1,13 @@
+case_id,reset,enable,input_a,input_b,expected_hw_output,test_expected,category,purpose
+SYN-T01,0,1,1,1,1,1,Normal active,Matches practice T08 - normal enabled AND=1 output (VAL-T01)
+SYN-T02,0,1,,1,x,x,Missing input,Blank input_a modeled as 1'bx in simulation - no silent coercion to 0 (VAL-T02)
+SYN-T03,1,1,1,1,0,1,Constraint violation,Negative test - active-high reset forces 0 while bogus expected=1 triggers MISMATCH (VAL-T03)
+SYN-T04,0,1,1,1,1,1,Sequential prime,Drives out=1 to prime DUT before reset preemption check
+SYN-T05,1,1,1,1,0,0,Reset preemption,Asserts reset=1 directly after out=1 - confirms 1-to-0 drop on next posedge clk
+SYN-T06,0,1,1,1,1,1,Sequential prime,Drives out=1 to prime DUT before disable preemption check
+SYN-T07,0,0,1,1,0,0,Disable preemption,Drops enable=0 directly after out=1 - confirms forced-low 1-to-0 (not state hold)
+SYN-T08,0,1,x,0,0,0,4-state AND masking,Drives input_a=x with input_b=0 - verifies controlling 0 masks x to out=0
+SYN-T09,1,1,x,1,0,0,Reset over unknown,Drives reset=1 with input_a=x - verifies reset priority overrides unknown to out=0
+SYN-T10,0,1,1,1,1,1,X-recovery,Drives valid active inputs after reset and x stimuli - confirms clean recovery to out=1
+SYN-T11A,0,1,0,1,1,1,Mid-cycle stability,Toggles input_a=0 at 267ns before posedge clk - confirms registered out holds 1 at 269ns
+SYN-T11B,0,1,0,1,0,0,Synchronous update,Checks registered out updates to 0 at 276ns right after posedge clk at 275ns
